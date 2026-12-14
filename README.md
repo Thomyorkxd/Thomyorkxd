@@ -1,0 +1,24 @@
+# Hola, soy Thomas Fuentes 👋
+
+**Desarrollador de Software Junior** · Estudiante de Ingeniería en Informática (INACAP) · Santiago, Chile
+
+- 💼 Actualmente desarrollo en **Frigonor SpA**: proyecto **Odoo** con Python, control de versiones con Git/GitHub, QA y documentación.
+- 🎓 Estudio Ingeniería en Informática en INACAP desde 2024.
+- 🔐 Cursos Cisco NetAcad: Hacker Ético, Ciberseguridad e Introducción a la IA (2025).
+- 🌐 Idiomas: español nativo, chino mandarín avanzado, inglés intermedio.
+- 📫 Contacto: thommy.foward19@gmail.com
+
+## 🛠️ Tecnologías
+
+**Lenguajes:** Python · SQL · JavaScript · Java · C#
+**Frameworks y herramientas:** Odoo · Django · FastAPI · PostgreSQL · Git/GitHub · HTML/CSS
+**Otros:** QA y testing · documentación técnica · ciberseguridad
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [EcoWatt TI](https://github.com/Thomyorkxd/ecowatt-ti) | Dashboard para medir y reducir el consumo eléctrico de 448 PC: agente que envía lecturas a un servidor, panel en vivo y app móvil. | Python · FastAPI · PostgreSQL · JavaScript |
+
+---
+Abierto a oportunidades como **desarrollador junior** desde enero de 2027.
