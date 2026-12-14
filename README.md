@@ -10,9 +10,9 @@
 
 ## 🛠️ Tecnologías
 
-**Lenguajes:** Python · SQL · JavaScript · Java · C#
-**Frameworks y herramientas:** Odoo · Django · FastAPI · PostgreSQL · Git/GitHub · HTML/CSS
-**Otros:** QA y testing · documentación técnica · ciberseguridad
+- **Lenguajes:** Python · SQL · JavaScript · Java · C#
+- **Frameworks y herramientas:** Odoo · Django · FastAPI · PostgreSQL · Git/GitHub · HTML/CSS
+- **Otros:** QA y testing · documentación técnica · ciberseguridad
 
 ## 🚀 Proyectos destacados
 
