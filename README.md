@@ -18,6 +18,7 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [ThomTech Deck](https://github.com/Thomyorkxd/thomdeck) | Convierte un teléfono antiguo en un panel de control HUD para el PC: widgets en vivo (CPU, clima, música, volumen), botones configurables y asistente de voz en español sin internet. | Python · FastAPI · WebSockets · Vosk · JavaScript |
 | [EcoWatt TI](https://github.com/Thomyorkxd/ecowatt-ti) | Dashboard para medir y reducir el consumo eléctrico de 448 PC: agente que envía lecturas a un servidor, panel en vivo y app móvil. | Python · FastAPI · PostgreSQL · JavaScript |
 
 ---
